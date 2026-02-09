@@ -1,6 +1,7 @@
 let app = new Vue({
     el: '#app',
     data: {
-        product: "Socks"
+        product: "Socks",
+        details: "new sock"
     }
 })
